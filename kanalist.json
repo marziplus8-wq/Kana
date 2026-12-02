@@ -902,6 +902,24 @@
     "top_event": false
   },
   {
+    "id": 51,
+    "title": "Ramo",
+    "amharic_title": "ራሞ",
+    "poster": "https://marziplus8-wq.github.io/Kana/photo/ramo.jpg",
+    "banner": "https://marziplus8-wq.github.io/Kana/photo/ramo.jpg",
+    "description": "ፍቅር፣ በቀል እና የስልጣን ፍልሚያ የተቀላቀሉበት አስደናቂ ተከታታይ ፊልም።",
+    "genre": "Drama",
+    "country": "Turkey",
+    "language": "Turkish",
+    "video_link": "https://pub-6d94be894a8b4e14a6472bfe42a2257e.r2.dev/ramo",
+    "releaseYear": 2025,
+    "rating": 9.5,
+    "parts": 130,
+    "views": 104000,
+    "featured": false,
+    "top_event": false
+  },
+  {
     "id": 100,
     "title": "Ehel Wuha 114",
     "amharic_title": "እህል ውሃ 114",
